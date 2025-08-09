@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Onest:wght@100..900&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    font-family: "Comic Relief", system-ui;
+}
+
+.container {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    align-content: center;
+    justify-items: center;
+    height: 100vh;
+}
+
+.birthday {
+    width: 30vh;
+}
+
+.title {
+    font-weight: 500;
+    font-size: 2rem;
+}
+
+.birth-text {
+    text-align: left;
+    width: 97%;
+}
+
+#fecha {
+    width: 97%;
+}
+
+.boton-calcular {
+    margin-top: 0.4rem;
+    padding: 0.5rem 0;
+    width: 100%;
+    border: 0;
+    border-radius: 6px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.582);
+    cursor: pointer;
+}
